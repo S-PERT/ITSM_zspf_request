@@ -691,3 +691,16 @@ editor.chain().focus().unsetBackgroundColor().run();
   box-shadow: 0 2px 6px rgba(0, 0, 0, .06);
 }
 ```
+
+<br>
+
+#### 23) annotation.xml — 고객업체코드 변경 시 진행상태(Zstat) Side Effects 추가
+
+백엔드 `setDefault`(create / `Custno` 변경 시 실행)가 진행상태(`Zstat`)가 비어 있으면 `'N'`으로 채우도록 바뀌어, `CustnoChange`의 TargetProperties에 진행상태와 그 텍스트·색상 필드를 추가했습니다. 고객업체코드를 입력하면 진행상태가 즉시 화면에 반영됩니다.
+
+```xml
+<!-- CustnoChange TargetProperties (추가분) -->
+<PropertyPath>Zstat</PropertyPath>
+<PropertyPath>StatusText</PropertyPath>
+<PropertyPath>ZstatCriticality</PropertyPath>
+```
