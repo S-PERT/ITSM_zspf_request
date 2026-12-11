@@ -1,6 +1,7 @@
-.cm-editor{width:100%;box-sizing:border-box;border:1px solid var(--sapGroup_ContentBorderColor,#dce1e8);border-radius:12px;background:var(--sapGroup_ContentBackground,#fff);overflow:hidden;color:var(--sapTextColor,#1d2738)}
+.cm-editor{width:100%;box-sizing:border-box;border:1px solid var(--sapGroup_ContentBorderColor,#dce1e8);border-radius:12px;background:var(--sapGroup_ContentBackground,#fff);overflow:clip;color:var(--sapTextColor,#1d2738)}
 .cm-editor:focus-within{border-color:var(--sapField_Focus_BorderColor,#687dec);box-shadow:0 0 0 2px rgba(99,102,241,.08)}
 .cm-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:10px 14px;border-bottom:1px solid var(--sapGroup_ContentBorderColor,#e8ebf0);background:var(--sapToolbar_Background,#fafbfc)}
+.cm-editor:focus-within .cm-sticky-top{position:sticky;top:0;z-index:5;background:var(--sapToolbar_Background,#fafbfc);box-shadow:0 2px 6px rgba(0,0,0,.06)}
 .cm-toolbar button,.cm-toolbar select,.cm-link-panel button{font:inherit;font-size:13px;color:inherit;background:transparent;border:0;border-radius:6px;min-height:32px;padding:5px 9px;cursor:pointer}
 .cm-toolbar select{border-right:1px solid #e0e4ec;border-radius:0;margin-right:5px;min-width:85px}
 .cm-toolbar button:hover,.cm-toolbar button[aria-pressed=true]{background:var(--sapList_SelectionBackgroundColor,#eaf0ff);color:var(--sapSelectedColor,#4359bd)}

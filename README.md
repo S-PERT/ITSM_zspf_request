@@ -676,3 +676,18 @@ editor.chain().focus().unsetBackgroundColor().run();
 ```
 
 
+
+<br>
+
+#### 22) tiptap.js / editor.css — 작성 중 툴바·링크·형광펜 패널 상단 고정
+
+에디터(본문 또는 툴바)에 포커스가 있는 동안, 스크롤해도 툴바와 링크/형광펜 패널이 화면 상단에 고정되도록 했습니다. 번들에서 툴바(`.cm-toolbar`)와 두 패널(`.cm-link-panel`, `.cm-highlight-panel`)을 `.cm-sticky-top` 래퍼로 묶고, CSS에서 `:focus-within`일 때만 `position: sticky`를 적용합니다. `.cm-editor`의 `overflow: hidden`은 sticky를 막기 때문에 `overflow: clip`으로 바꿨습니다. zspf_custmaster, zspf_notice, zspf_request에 같은 변경을 적용했습니다.
+
+```css
+.cm-editor { overflow: clip; }
+.cm-editor:focus-within .cm-sticky-top {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--sapToolbar_Background, #fafbfc);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .06);
+}
+```
